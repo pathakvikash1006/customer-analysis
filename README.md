@@ -4,8 +4,6 @@
 This project focuses on advanced data manipulation using **Python Pandas**.  
 The objective is to analyze customer sales data along with customer churn information by cleaning, merging, and aggregating multiple datasets.
 
-This project is submitted for **Task 5 – Week 5: Advanced Data Manipulation with Pandas**.
-
 ---
 
 ## Objectives
@@ -102,3 +100,4 @@ The notebook includes screenshots showing:
 
 ## Conclusion
 This project demonstrates effective use of Pandas for real-world data analysis tasks such as data cleaning, merging, and aggregation, fulfilling all the requirements of the assignment.
+
